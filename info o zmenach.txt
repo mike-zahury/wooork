@@ -1,0 +1,1 @@
+- v admin dashboard je jiz tabulka s vykazy prace nastavena na neomezene radky (bylo 10)
